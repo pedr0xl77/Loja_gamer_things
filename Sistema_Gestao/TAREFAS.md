@@ -28,29 +28,29 @@ O desenvolvimento será realizado de maneira incremental, garantindo que cada m�
 - [x] Definir o repositório do projeto.
 - [x] Inicializar o Git.
 - [x] Criar o `.gitignore`.
-- [ ] Realizar o primeiro commit.
-- [ ] Definir padrão de nomenclatura de arquivos e diretórios.
+- [x] Realizar o primeiro commit.
+- [x] Definir padrão de nomenclatura de arquivos e diretórios.
 
 ### 1.2 — Ambiente Python
 
-- [ ] Verificar a instalação do Python.
-- [ ] Criar ambiente virtual.
-- [ ] Ativar ambiente virtual.
-- [ ] Criar `requirements.txt`.
-- [ ] Instalar as dependências iniciais.
-- [ ] Validar execução do Python no ambiente.
+- [x] Verificar a instalação do Python.
+- [x] Criar ambiente virtual.
+- [x] Ativar ambiente virtual.
+- [x] Criar `requirements.txt`.
+- [x] Instalar as dependências iniciais.
+- [x] Validar execução do Python no ambiente.
 
 ### 1.3 — Estrutura de diretórios
 
-- [ ] Criar diretório `config`.
-- [ ] Criar diretório `database`.
-- [ ] Criar diretório `models`.
-- [ ] Criar diretório `repositories`.
-- [ ] Criar diretório `services`.
-- [ ] Criar diretório `interfaces`.
-- [ ] Criar diretório `tests`.
-- [ ] Criar diretório `docs`.
-- [ ] Criar arquivos `__init__.py` necessários.
+- [x] Criar diretório `config`.
+- [x] Criar diretório `database`.
+- [x] Criar diretório `models`.
+- [x] Criar diretório `repositories`.
+- [x] Criar diretório `services`.
+- [x] Criar diretório `interfaces`.
+- [x] Criar diretório `tests`.
+- [x] Criar diretório `docs`.
+- [x] Criar arquivos `__init__.py` necessários.
 
 ### 1.4 — Configurações
 
