@@ -8,7 +8,7 @@ O desenvolvimento será realizado de maneira incremental, garantindo que cada m�
 
 ## Controle de progresso
 
-- [ ] Etapa 01 — Planejamento e estruturação
+- [x] Etapa 01 — Planejamento e estruturação
 - [ ] Etapa 02 — Banco de dados
 - [ ] Etapa 03 — Módulo de produtos
 - [ ] Etapa 04 — Módulo de estoque
@@ -54,11 +54,11 @@ O desenvolvimento será realizado de maneira incremental, garantindo que cada m�
 
 ### 1.4 — Configurações
 
-- [ ] Criar `.env`.
-- [ ] Criar `.env.example`.
-- [ ] Criar `config/settings.py`.
-- [ ] Definir variáveis de ambiente.
-- [ ] Garantir que o `.env` esteja protegido pelo Git.
+- [x] Criar `.env`.
+- [x] Criar `.env.example`.
+- [x] Criar `config/settings.py`.
+- [x] Definir variáveis de ambiente.
+- [x] Garantir que o `.env` esteja protegido pelo Git.
 
 ### 1.5 — Documentação
 
@@ -371,8 +371,8 @@ Sistema preparado para integração com a arquitetura Home Lab.
 
 Utilizar esta seção para registrar as principais entregas e decisões do projeto.
 
-| Data | Etapa | Descrição |
-|---|---|---|
+| Data       | Etapa        | Descrição                                  |
+| ---------- | ------------ | ------------------------------------------ |
 | 04/12/2026 | Planejamento | Definição inicial do projeto e arquitetura |
 
 ---
@@ -386,6 +386,6 @@ Utilizar esta seção para registrar as principais entregas e decisões do proje
 - Operações críticas deverão possuir tratamento de erros e transações.
 - A documentação deverá acompanhar a evolução do projeto.
 
-**Status atual:** Planejamento inicial.
+**Status atual:** Estrutura inicial e configurações concluídas.
 
-**Próxima atividade:** Iniciar a Etapa 01 — Planejamento e estruturação.
+**Próxima atividade:** Revisar a documentação e iniciar a Etapa 02 — Banco de dados

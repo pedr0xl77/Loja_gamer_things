@@ -2,22 +2,25 @@
 
 ## 1. Sobre o projeto
 
-O Sistema de Gestão Comercial é uma aplicação desktop desenvolvida em Python, utilizando Tkinter e PostgreSQL, com o objetivo de integrar o gerenciamento de estoque e o controle de vendas.
+O Sistema de Gestão Comercial é um projeto de aplicação desktop desenvolvido em Python, utilizando Tkinter e PostgreSQL.
 
-O projeto será desenvolvido inicialmente de maneira independente, mas seguindo uma arquitetura modular que permita sua futura integração ao projeto principal Home Lab.
+Seu objetivo é oferecer uma solução para gerenciamento comercial, integrando cadastro de produtos, controle de estoque e gerenciamento de vendas.
 
-A aplicação deverá permitir o gerenciamento de produtos, movimentações de estoque, vendas, clientes e fornecedores, mantendo todas as informações centralizadas no banco de dados.
+O projeto está sendo desenvolvido de maneira modular, com separação entre interface gráfica, regras de negócio e acesso aos dados.
 
-## 2. Objetivos
+Futuramente, o sistema será preparado para integração com a infraestrutura do projeto Home Lab.
 
-- Desenvolver um sistema integrado de estoque e vendas.
-- Garantir a consistência das informações armazenadas.
+## 2. Objetivos do projeto
+
+- Desenvolver um sistema de gestão comercial.
+- Implementar controle de produtos e estoque.
+- Gerenciar vendas e movimentações.
+- Utilizar PostgreSQL para persistência dos dados.
 - Organizar o código em módulos independentes.
 - Aplicar boas práticas de desenvolvimento.
-- Separar interface, regras de negócio e acesso aos dados.
-- Preparar o sistema para futuramente utilizar uma API e um banco de dados remoto.
+- Preparar o sistema para uma futura integração com uma API no Home Lab.
 
-## 3. Tecnologias
+## 3. Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 |---|---|
@@ -29,115 +32,195 @@ A aplicação deverá permitir o gerenciamento de produtos, movimentações de e
 | Pytest | Testes automatizados |
 | Git | Versionamento |
 
-## 4. Modelo de negócio
+## 4. Estado atual do projeto
 
-O sistema será dividido nos seguintes módulos:
+O projeto encontra-se na fase inicial de estruturação e configuração do ambiente de desenvolvimento.
 
-### Produtos
-- Cadastro de produtos.
-- Consulta de produtos.
-- Edição de informações.
-- Desativação de produtos.
-- Controle de preços e custos.
+### 4.1 O que já foi realizado
 
-### Estoque
-- Registro de entradas.
-- Registro de saídas.
-- Consulta de quantidades disponíveis.
-- Histórico de movimentações.
-- Controle de estoque mínimo.
+- [x] Criação do repositório Git.
+- [x] Configuração do versionamento.
+- [x] Criação do arquivo `.gitignore`.
+- [x] Criação do ambiente virtual Python (`.venv`).
+- [x] Instalação das dependências iniciais.
+- [x] Criação do `requirements.txt`.
+- [x] Criação da estrutura inicial de diretórios.
+- [x] Criação dos arquivos `__init__.py` necessários.
+- [x] Criação do arquivo `.env`.
+- [x] Criação do arquivo `.env.example`.
+- [x] Configuração do carregamento de variáveis de ambiente.
+- [x] Criação de `config/settings.py`.
+- [x] Teste de importação e leitura das configurações.
+- [x] Teste de funcionamento do Tkinter em `app.py`.
 
-### Vendas
-- Criação de vendas.
-- Adição de produtos.
-- Cálculo de valores.
-- Validação de disponibilidade.
-- Registro de vendas.
-- Cancelamento de vendas.
+### 4.2 O que ainda será desenvolvido
 
-### Clientes
-- Cadastro de clientes.
-- Consulta de informações.
-- Histórico de compras.
+- [ ] Configuração do PostgreSQL.
+- [ ] Criação da conexão entre Python e PostgreSQL.
+- [ ] Modelagem das tabelas.
+- [ ] Desenvolvimento dos módulos de produtos.
+- [ ] Desenvolvimento do controle de estoque.
+- [ ] Desenvolvimento do módulo de vendas.
+- [ ] Implementação das regras de negócio.
+- [ ] Desenvolvimento das interfaces gráficas.
+- [ ] Implementação dos testes automatizados.
+- [ ] Preparação para integração com o Home Lab.
 
-### Fornecedores
-- Cadastro de fornecedores.
-- Consulta de informações.
-- Relacionamento com produtos.
+## 5. Estrutura do projeto
 
-### Relatórios
-- Histórico de vendas.
-- Consulta de movimentações.
-- Indicadores comerciais.
+A estrutura está sendo desenvolvida gradualmente. Abaixo estão identificados os diretórios e arquivos existentes e aqueles planejados para as próximas etapas.
 
-### Usuários
-- Cadastro e gerenciamento de usuários.
-- Controle de acesso.
-- Identificação do responsável pelas operações.
+**Legenda:**
+- `[EXISTENTE]` Arquivo ou diretório já criado.
+- `[PLANEJADO]` Arquivo ou diretório previsto para desenvolvimento futuro.
 
-## 5. Regras de negócio
+```text
+Sistema_gestao/
+│
+├── .venv/                      [EXISTENTE - local]
+├── .env                        [EXISTENTE]
+├── .env.example                [EXISTENTE]
+├── .gitignore                  [EXISTENTE]
+├── app.py                      [EXISTENTE]
+├── requirements.txt            [EXISTENTE]
+├── README.md                   [EXISTENTE]
+├── TAREFAS.md                  [EXISTENTE]
+│
+├── config/                     [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   └── settings.py              [EXISTENTE]
+│
+├── database/                   [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── connection.py           [PLANEJADO]
+│   ├── migrations/             [PLANEJADO]
+│   └── seeds/                  [PLANEJADO]
+│
+├── models/                     [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── produto.py              [PLANEJADO]
+│   ├── venda.py                [PLANEJADO]
+│   └── item_venda.py           [PLANEJADO]
+│
+├── repositories/               [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── produto_repository.py   [PLANEJADO]
+│   └── venda_repository.py     [PLANEJADO]
+│
+├── services/                   [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── produto_service.py      [PLANEJADO]
+│   ├── estoque_service.py      [PLANEJADO]
+│   └── venda_service.py        [PLANEJADO]
+│
+├── interfaces/                 [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── main_window.py          [PLANEJADO]
+│   └── telas/                  [PLANEJADO]
+│
+├── tests/                      [EXISTENTE]
+│   ├── __init__.py             [EXISTENTE]
+│   ├── test_produtos.py        [PLANEJADO]
+│   └── test_vendas.py          [PLANEJADO]
+│
+└── docs/                       [EXISTENTE]
+    └── documentos futuros      [PLANEJADO]
+```
+
+**Observações:**
+
+- Os arquivos marcados como planejados ainda não foram implementados.
+- Os diretórios existentes já possuem sua estrutura inicial.
+- O ambiente `.venv` existe apenas localmente e não deve ser versionado.
+- Novos arquivos serão adicionados conforme cada etapa do desenvolvimento for concluída.
+- A estrutura poderá ser ajustada conforme as necessidades reais do sistema.
+
+## 6. Organização da arquitetura
+
+O projeto seguirá uma arquitetura modular em camadas.
+
+| Diretório | Responsabilidade |
+|---|---|
+| `config/` | Configurações da aplicação |
+| `database/` | Conexão e persistência dos dados |
+| `models/` | Representação das entidades |
+| `repositories/` | Operações de acesso aos dados |
+| `services/` | Regras de negócio e validações |
+| `interfaces/` | Interfaces gráficas |
+| `tests/` | Testes automatizados |
+| `docs/` | Documentação complementar |
+
+O fluxo planejado de comunicação será:
+
+**Interfaces → Services → Repositories → Database**
+
+A interface gráfica não deverá acessar diretamente o banco de dados nem concentrar regras de negócio.
+
+## 7. Regras de negócio planejadas
+
+O sistema deverá respeitar as seguintes regras:
 
 1. Um produto poderá possuir diversas movimentações de estoque.
 2. Uma venda poderá conter vários produtos.
-3. Uma venda concluída deverá gerar a respectiva baixa de estoque.
+3. Uma venda concluída deverá gerar a baixa correspondente no estoque.
 4. Não será permitido vender quantidades superiores ao estoque disponível.
-5. Uma venda cancelada deverá gerar a reversão da movimentação correspondente.
-6. Todas as movimentações deverão possuir registro histórico.
-7. O preço praticado em uma venda deverá ser preservado no histórico, mesmo que o preço cadastrado do produto seja alterado posteriormente.
-8. As operações de venda e atualização do estoque deverão ser executadas em uma transação de banco de dados.
-9. As informações financeiras deverão utilizar tipos numéricos com precisão decimal.
+5. Uma venda cancelada deverá reverter a movimentação correspondente.
+6. As movimentações deverão possuir histórico.
+7. O preço praticado deverá ser preservado no histórico da venda.
+8. Operações críticas deverão utilizar transações no banco de dados.
+9. Valores financeiros deverão utilizar tipos numéricos com precisão decimal.
 
-## 6. Arquitetura
+Essas regras ainda serão implementadas e testadas durante o desenvolvimento.
 
-O projeto utilizará uma arquitetura em camadas.
+## 8. Planejamento de desenvolvimento
 
-### Interface (Tkinter)
-Responsável pela apresentação das informações e interação com o usuário.
+O projeto será desenvolvido de maneira incremental, seguindo as seguintes etapas:
 
-### Services
-Responsável pelas regras de negócio, validações e coordenação das operações.
+| Etapa | Descrição | Situação |
+|---|---|---|
+| 01 | Planejamento e estruturação | Em andamento |
+| 02 | Configuração do PostgreSQL | Pendente |
+| 03 | Módulo de produtos | Pendente |
+| 04 | Módulo de estoque | Pendente |
+| 05 | Módulo de vendas | Pendente |
+| 06 | Interface gráfica | Pendente |
+| 07 | Testes e estabilidade | Pendente |
+| 08 | Preparação para Home Lab | Pendente |
 
-### Repositories
-Responsável pela comunicação com o banco de dados, incluindo consultas, inserções, atualizações e exclusões.
+O acompanhamento detalhado das atividades será realizado no arquivo `TAREFAS.md`.
 
-### Models
-Responsável pela representação das entidades do sistema.
+## 9. Integração futura com Home Lab
 
-### Database
-Responsável pela conexão e estrutura de persistência dos dados.
+Após a implementação e validação da aplicação inicial, o projeto será preparado para integração com a infraestrutura Home Lab.
 
-### Fluxo de comunicação
+A arquitetura planejada contará com:
 
-Interface → Services → Repositories → Database.
+- Servidor PostgreSQL dedicado.
+- Servidor de aplicação.
+- API para comunicação entre os componentes.
+- Servidor DevOps para versionamento e implantação.
+- Comunicação protegida entre os servidores.
 
-A interface não deverá executar consultas SQL diretamente nem conter regras de negócio.
+A integração será realizada posteriormente, sem comprometer a organização modular do sistema.
 
-## 7. Estrutura de diretórios
+## 10. Segurança e boas práticas
 
-```text
-sistema_gestao/
-│
-├── main.py
-├── requirements.txt
-├── .env
-├── .env.example
-├── .gitignore
-├── README.md
-├── TAREFAS.md
-│
-├── config/
-│   ├── __init__.py
-│   ├── settings.py
-│   └── database.py
-│
-├── database/
-│   ├── __init__.py
-│   ├── connection.py
-│   ├── migrations/
-│   └── seeds/
-│
-├── models/
-│   ├── __init__.py
-│   ├── produto.py
-│   ├── venda.py
-│   ├── item_v
+Durante o desenvolvimento serão adotadas as seguintes práticas:
+
+- Não armazenar credenciais diretamente no código.
+- Manter o `.env` protegido pelo `.gitignore`.
+- Disponibilizar o `.env.example` como modelo de configuração.
+- Separar regras de negócio da interface.
+- Utilizar transações em operações críticas.
+- Validar os dados antes de armazená-los.
+- Manter o projeto versionado com Git.
+
+## 11. Status do projeto
+
+**Fase atual:** Planejamento e estruturação do ambiente.
+
+**Próxima atividade:** Finalizar a documentação inicial e iniciar a configuração do PostgreSQL.
+
+---
+
+Projeto em desenvolvimento — Sistema de Gestão Comercial.
